@@ -1,6 +1,6 @@
 # How-To: Running the Entra SMS/Voice Audit
 
-**Author:** Shannon Eldridge-Kuehn · [Cloudy Musings](https://shankuehn.io) · [@sbkuehn](https://github.com/sbkuehn)
+**Author:** Shannon Eldridge-Kuehn · [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com) · [@sbkuehn](https://github.com/sbkuehn)
 
 This guide walks through setup and execution of
 `scripts/Get-EntraSmsVoiceAudit.ps1` from a clean machine to a finished

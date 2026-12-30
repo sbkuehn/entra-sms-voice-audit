@@ -33,7 +33,7 @@
 
 .NOTES
     Author:   Shannon Eldridge-Kuehn
-    Blog:     https://shankuehn.io
+    Blog:     https://wrongroadsworthtaking.com
     GitHub:   https://github.com/sbkuehn
     Requires: Microsoft.Graph.Authentication, Microsoft.Graph.Users,
               Microsoft.Graph.Identity.SignIns

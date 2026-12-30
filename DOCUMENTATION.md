@@ -1,6 +1,6 @@
 # Technical Documentation: Entra SMS/Voice Audit Toolkit
 
-**Author:** Shannon Eldridge-Kuehn · [Cloudy Musings](https://shankuehn.io) · [@sbkuehn](https://github.com/sbkuehn)
+**Author:** Shannon Eldridge-Kuehn · [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com) · [@sbkuehn](https://github.com/sbkuehn)
 
 This document covers what the script does under the hood, the design
 decisions behind it, and how to extend or scale it.
